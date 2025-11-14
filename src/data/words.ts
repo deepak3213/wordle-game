@@ -534,6 +534,14 @@ export const getRandomWord = () => {
   return WORDS[Math.floor(Math.random() * WORDS.length)];
 };
 
-export const isValidWord = (word) => {
+export const isValidWord = (word: string) => {
   return WORDS.includes(word.toUpperCase());
 };
+
+export function range(val: number) {
+  let arr = [];
+  for (let i = 0; i <= val - 1; i++) {
+    arr.push(i);
+  }
+  return arr;
+}
